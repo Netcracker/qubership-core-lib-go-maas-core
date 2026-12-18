@@ -1,14 +1,14 @@
 module github.com/netcracker/qubership-core-lib-go-maas-core/v3
 
-go 1.26.5
+go 1.27.0
 
 require (
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/knadh/koanf/providers/confmap v1.0.1
-	github.com/netcracker/qubership-core-lib-go-maas-client/v3 v3.8.1
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
+	github.com/netcracker/qubership-core-lib-go-maas-client/v3 v3.8.2
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/stretchr/testify v1.12.1
 )
 
@@ -26,7 +26,7 @@ require (
 	github.com/knadh/koanf/v2 v2.4.1 // indirect
 	github.com/mitchellh/copystructure v1.2.0 // indirect
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
-	github.com/netcracker/qubership-core-lib-go-stomp-websocket/v3 v3.7.1 // indirect
+	github.com/netcracker/qubership-core-lib-go-stomp-websocket/v3 v3.7.2 // indirect
 	github.com/rabbitmq/amqp091-go v1.17.0 // indirect
 	github.com/viney-shih/go-lock v1.1.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
