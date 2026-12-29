@@ -26,7 +26,7 @@ require (
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
 	github.com/netcracker/qubership-core-lib-go-stomp-websocket/v3 v3.4.9 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
-	github.com/rabbitmq/amqp091-go v1.10.0 // indirect
+	github.com/rabbitmq/amqp091-go v1.14.0 // indirect
 	github.com/viney-shih/go-lock v1.1.2 // indirect
 	golang.org/x/net v0.43.0 // indirect
 	golang.org/x/sync v0.15.0 // indirect
