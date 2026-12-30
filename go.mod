@@ -5,7 +5,7 @@ go 1.26.2
 require (
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/gorilla/websocket v1.5.3
-	github.com/jarcoal/httpmock v1.4.1
+	github.com/jarcoal/httpmock v1.4.2
 	github.com/netcracker/qubership-core-lib-go-maas-client/v3 v3.4.9
 	github.com/netcracker/qubership-core-lib-go/v3 v3.10.0
 	github.com/stretchr/testify v1.11.1
